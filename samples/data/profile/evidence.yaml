@@ -1,0 +1,17 @@
+# FICTIONAL sample evidence for tests and --sample runs. Not a real person.
+evidence:
+  - {id: E01, type: internship, title: "Backend intern, ExampleCorp (sample)", source: "CV p.1", verified: true, own_work: true,
+     production: false, metrics: [], dates: "2025-06 to 2025-08", skills: [Python, SQL], details: "Built internal REST endpoints"}
+  - {id: E02, type: own_project, title: "sample-portfolio", source: "https://github.com/example/sample-portfolio", verified: true,
+     own_work: true, skills: [JavaScript, React]}
+  - {id: E03, type: own_project, title: "sample-api", source: "https://github.com/example/sample-api", verified: true,
+     own_work: true, skills: [Python]}
+  - {id: E04, type: coursework, title: "DBMS course", source: "CV p.1", verified: true, skills: [SQL]}
+  - {id: E05, type: certificate, title: "Docker fundamentals certificate (sample)", source: "CV p.2", verified: true, skills: [Docker]}
+  - {id: E06, type: dsa_platform, title: "LeetCode", source: "user screenshot, 2026-12-10", verified: true,
+     stats: {platform: leetcode, solved: 250, rating: unknown}, skills: [Data Structures and Algorithms]}
+  - {id: E07, type: coursework, title: "Machine Learning elective", source: "CV p.1", verified: true, skills: [Machine Learning]}
+  - {id: E08, type: fork, title: "fork of example/go-web-server", source: "https://github.com/example/go-web-server", verified: true,
+     own_work: false, skills: [Go]}
+  - {id: E09, type: own_project, title: "TypeScript CLI tool (not on GitHub)", source: "user, 2026-12-10", verified: false,
+     own_work: true, skills: [TypeScript]}

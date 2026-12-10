@@ -1,0 +1,12 @@
+# FICTIONAL sample profile for tests and --sample runs. Not a real person.
+note: INTERNAL - never print these ratings on a resume or cover letter.
+skills:
+  - {name: Python, field: Languages, proposed_level: 3, level: 3, evidence: [E01, E03]}
+  - {name: JavaScript, field: Languages, proposed_level: 2, level: 2, evidence: [E02]}
+  - {name: TypeScript, field: Languages, proposed_level: 2, level: 2, evidence: [E09]}
+  - {name: Go, field: Languages, proposed_level: 2, level: 0, evidence: [E08]}
+  - {name: React, field: Web, proposed_level: 2, level: 2, evidence: [E02]}
+  - {name: SQL, field: Backend, proposed_level: 2, level: 2, evidence: [E01, E04]}
+  - {name: Data Structures and Algorithms, field: DSA, proposed_level: 2, level: 2, evidence: [E06]}
+  - {name: Docker, field: DevOps & Cloud, proposed_level: 2, level: 1, evidence: [E05]}
+  - {name: Machine Learning, field: Data & ML, proposed_level: 1, level: 1, evidence: [E07]}

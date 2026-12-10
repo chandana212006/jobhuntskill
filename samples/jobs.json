@@ -1,0 +1,18 @@
+[
+  {"company": "Acme Analytics Pvt Ltd", "role": "Software Engineer I", "location": "Bengaluru, India", "work_mode": "hybrid",
+   "source": "greenhouse", "apply_url": "https://boards.example.com/acme/jobs/101?utm_source=x", "posted_date": "2026-12-10",
+   "requirements": [{"skill": "Python", "required": true}, {"skill": "SQL", "required": true}, {"skill": "Docker", "required": false}],
+   "contacts": [{"name": "Sample Recruiter", "role": "Recruiter", "connection": "second", "contact": "published", "common_ground": 0.5, "hiring_signal": 1}]},
+  {"company": "Acme Analytics", "role": "Software Engineer I", "location": "Bangalore", "source": "naukri-alert-email",
+   "apply_url": "https://boards.example.com/acme/jobs/101", "posted_date": "today",
+   "requirements": [{"skill": "Python", "required": true}, {"skill": "SQL", "required": true}, {"skill": "Docker", "required": false}]},
+  {"company": "Beta Retail Tech", "role": "Frontend Developer", "location": "Pune", "source": "lever",
+   "apply_url": "https://jobs.example.com/beta/202", "posted_date": "2026-11-10",
+   "requirements": [{"skill": "JavaScript", "required": true}, {"skill": "ReactJS", "required": true}, {"skill": "TypeScript", "required": false}]},
+  {"company": "Gamma Health", "role": "ML Engineer", "location": "Remote", "source": "company-site",
+   "apply_url": "https://gamma.example.com/careers/303",
+   "requirements": [{"skill": "Machine Learning", "required": true, "level": 3}, {"skill": "PyTorch", "required": true}, {"skill": "Kubernetes", "required": true}]},
+  {"company": "Delta Startups", "role": "Backend Intern", "location": "Hyderabad", "source": "wellfound",
+   "apply_url": "https://delta.example.com/jobs/404", "posted_date": "3 days ago", "requirements": [],
+   "description": "Great role. Registration fee of Rs 2000 required.", "recruiter_email": "hr.delta@gmail.com"}
+]

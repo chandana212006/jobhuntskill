@@ -1,0 +1,59 @@
+# Tunable settings. Scripts read this file; edit freely.
+
+dry_run: false            # true = nothing is ever sent (the guard hook also blocks sends)
+timezone: Asia/Kolkata    # your own time zone
+
+scoring:
+  freshness:
+    half_life_days: 7     # F = max(floor, 100 * 0.5^(age / half_life))
+    floor: 5
+    floor_from_day: 30    # age >= this many days -> F = floor exactly
+    unknown_date: 25      # F when the posting date is unknown (also flagged)
+  match:
+    required_weight: 3
+    preferred_weight: 1
+    default_needed_level: 2
+  priority:
+    match_weight: 0.65
+    freshness_weight: 0.35
+    rounding: ceil        # P is rounded up to a whole number before tiering
+  tiers:                  # lower bounds, checked top-down; anything below P3 is P4
+    P1: 75
+    P2: 55
+    P3: 35
+  low_match_cap: 20       # any job with M <= this is P4
+  referral:
+    weights: {connection: 35, contact: 25, common_ground: 20, hiring_signal: 20}
+    connection: {first: 1.0, second: 0.6, alumni: 0.4, community: 0.4, none: 0.0}
+    contact: {verified: 1.0, published: 1.0, pattern: 0.3, none: 0.0}
+
+outreach:
+  max_cold_emails_per_day: 10
+  max_followups: 2
+  followup_gap_working_days: [4, 5]   # min, max
+  linkedin_note_max_chars: 200
+  max_contacts_per_company: 3
+  # Starting heuristic only; refine from your own reply data (see /followups).
+  send_window:
+    days: [Tue, Wed, Thu]
+    start: "08:30"
+    end: "11:00"
+
+scam:
+  personal_email_domains: [gmail.com, yahoo.com, yahoo.co.in, outlook.com, hotmail.com, rediffmail.com, ymail.com, protonmail.com, icloud.com]
+  fee_phrases: [registration fee, security deposit, training fee, refundable deposit, pay for training, processing fee, pay to apply, kit fee, joining fee]
+  other_phrases: [whatsapp only, telegram only, no interview required, earn per day, work from home and earn]
+
+profile:
+  # Evidence caps (rules, applied by script): certificate/course alone <= 1; one own project <= 2;
+  # two+ projects or an internship/job <= 3; 4 needs production use AND a stated measurable result.
+  # DSA thresholds below are a starting rubric (my heuristic, not an industry standard) - tune them.
+  dsa:
+    solved_for_2: 100
+    solved_for_3: 300
+    rating_for_3: {codeforces: 1400, leetcode: 1700, codechef: 1600}
+    rating_for_4: {codeforces: 1900, leetcode: 2100, codechef: 2000}
+
+tracker:
+  backend: xlsx            # xlsx | gsheets (set by /connect)
+  xlsx_path: data/tracker.xlsx
